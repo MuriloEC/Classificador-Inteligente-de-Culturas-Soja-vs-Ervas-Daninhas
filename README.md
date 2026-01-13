@@ -1,0 +1,1 @@
+# Classificador-Inteligente-de-Culturas-Soja-vs-Ervas-Daninhas
