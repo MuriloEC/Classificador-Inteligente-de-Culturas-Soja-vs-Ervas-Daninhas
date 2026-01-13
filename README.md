@@ -1,8 +1,5 @@
 # 🌿 Smart AgTech: Classificação de Soja e Ervas Daninhas com IA
 
-[![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
-[![YOLOv8](https://img.shields.io/badge/Model-YOLOv8--cls-green.svg)](https://ultralytics.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Este repositório contém um projeto de Visão Computacional focado no agronegócio, utilizando Deep Learning para classificar imagens de plantações de soja, identificando plantas invasoras e solo.
 
